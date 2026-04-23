@@ -1,0 +1,22 @@
+{
+  "name": "packaging",
+  "version": "1.0.0",
+  "description": "packaging project",
+  "main": "./src/index.js",
+  "scripts": {
+    "start": "electron ./src/index.js",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "keywords": [],
+  "author": "pdrusr",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^41.3.0",
+    "electron-builder": "^26.8.1"
+  },
+  "dependencies": {
+    "systeminformation": "^5.31.5"
+  }
+}
